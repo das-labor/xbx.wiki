@@ -27,15 +27,15 @@ There haven't been many new implementations since the last update, but we are wo
 
 ## 2010-11-21 More Implementations
 
-* SHAvite3 ist now present in both 256 and 512 bit output size in several implementations
-* Keccaka Thumb2 assembly on the Cortex-M3 (lm3s811-evb)
+* SHAvite3 ist now present in both [256](https://github.com/das-labor/xbx/blob/master/result/ciphers/shavite3256.page) and [512](https://github.com/das-labor/xbx/blob/master/result/ciphers/shavite3512.page) bit output size in several implementations
+* Keccaka Thumb2 assembly on the [Cortex-M3](https://github.com/das-labor/xbx/blob/master/results/sha3platforms/lm3s811-evb.page) (lm3s811-evb)
 * Skein 256-256 in AVR assembly (fhreefish-1_2_2)
 
 ## 2010-11-07 Version 2.0.1 available
 
-2.0.1 was used to create the current benchmark results as published under [AllResults] and Sha3Results at the end of last week.
+2.0.1 was used to create the current benchmark results as published under [AllResults](https://github.com/das-labor/xbx/wiki/AllResults) and [Sha3Results](https://github.com/das-labor/xbx/wiki/Sha3Results) at the end of last week.
 
-It can be downloaded using the downloads section (scroll down) or more conveniently by following the links at [HowToBenchmark#RequiredSoftware].
+It can be downloaded using the downloads section (scroll down) or more conveniently by following the links at [HowToBenchmark](https://github.com/das-labor/xbx/wiki/HowToBenchmark#required-software).
 
 ### Changes since 2.0.0
 
