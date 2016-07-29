@@ -11,18 +11,14 @@ Our dataset offers three points of entry:
 
 Our dataset offers three points of entry:
 
-Platform Overview
-
-Hash Function Overview
-
-Run (Dataset) Overview
+* [Platform Overview](https://github.com/das-labor/xbx/blob/master/results2011/sha3platforms.page)
+* [Hash Function Overview](https://github.com/das-labor/xbx/blob/master/results2011/sha3ciphers.page)
+* [Run (Dataset) Overview](https://github.com/das-labor/xbx/blob/master/results2011/runs.page)
 
 # 2010 Datasets
 
 These datasets contain the sha3 round 2 results.
 
-Platform Overview
-
-Hash Function Overview
-
-Run (Dataset) Overview
+* [Platform Overview](https://github.com/das-labor/xbx/blob/master/results2010/sha3platforms.page)
+* [Hash Function Overview](https://github.com/das-labor/xbx/blob/master/results2010/sha3ciphers.page)
+* [Run (Dataset) Overview](https://github.com/das-labor/xbx/blob/master/results2010/runs.page)
