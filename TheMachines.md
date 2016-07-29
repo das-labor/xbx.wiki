@@ -8,9 +8,13 @@ The XBH setup comprises an Atmel ATmega644 microcontroller running at 16 MHz, a 
 
 The first XBD was of the same model ​[ATmega644](http://www.atmel.com/dyn/products/product_card.asp?part_id=3694 ) microcontroller used on the XBH.
 Since RAM was really tight with the demands of both our framework and non-size optimized implementations, we added the ​[ATmega1281](http://www.atmel.com/dyn/products/product_card.asp?part_id=3630 ).
+
 [ATmega644 XBH (right) with ATMega1281 XBD](https://github.com/das-labor/xbx/blob/master/documentation/images/atmega1281_small.jpg )
+
 Jens had an ARM920T based telemetry box we modified to be our 3rd XBD.
 With that preview on ARM speeds, we were eager to obtain a modern ARM based target and managed to get a Cortex-M3 based ​[LM3S811 eval board](http://www.luminarymicro.com/products/lm3s811_microcontroller.html ) (BIG thanks, Richard!!!).
+
 [ATmega644 XBH (right) with Cortex-M3 XBD](https://github.com/das-labor/xbx/blob/master/documentation/images/cortexm3_small.jpg )
+
 Finally Atmel shipped the ​[ATmega1284P](http://www.atmel.com/dyn/products/product_card.asp?part_id=4331 ) which we added to our portfolio.
 Currently we are working on using a DSL router (AVM Fritz! Box) and a NAS as XBDs.
