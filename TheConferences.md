@@ -29,4 +29,4 @@ Presenting XBX benchmarking [​results](http://csrc.nist.gov/groups/ST/hash/sha
 
 XBX Benchmarking Results January 2012 ​[Results](http://csrc.nist.gov/groups/ST/hash/sha-3/Round3/March2012/documents/papers/WENZEL_BENNER_paper.pdf)
 
-May Update: [Results](https://xbx.das-labor.org/trac/export/79/page/trunk/documentation/benchmarking_results_may_2012.pdf)
+May Update: [Results](https://github.com/das-labor/xbx/blob/master/documentation/benchmarking_results_may_2012.pdf)ntation/benchmarking_results_may_2012.pdf)
